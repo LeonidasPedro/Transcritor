@@ -1,4 +1,4 @@
-# Monta a pasta Transcritor-1.3 e o Transcritor-1.3.zip a partir das fontes oficiais.
+# Monta a pasta Transcritor-1.3 e o Transcritor.zip a partir das fontes oficiais.
 # Uso no Windows: clique com o botao direito neste arquivo > "Executar com o PowerShell"
 # ou, num terminal PowerShell nesta pasta:
 #   powershell -ExecutionPolicy Bypass -File .\montar-zip.ps1

@@ -33,9 +33,9 @@ Você **não precisa** criar conta nem entender nada desta página.
 
 1. Nesta página, procure no lado direito a seção **"Releases"** e clique nela.
    (Se não encontrar, role a página até o fim ou acesse o link direto: `https://github.com/LeonidasPedro/Transcritor/releases`)
-2. Na versão mais recente, clique em **`Transcritor-1.3.zip`** para baixar. O arquivo tem cerca de 500 MB, então pode demorar alguns minutos.
+2. Na versão mais recente, clique em **`Transcritor.zip`** para baixar. O arquivo tem cerca de 500 MB, então pode demorar alguns minutos.
 3. Abra a pasta **Downloads** do seu computador.
-4. Clique com o botão direito em `Transcritor-1.3.zip` e escolha **"Extrair tudo..."** e depois **"Extrair"**.
+4. Clique com o botão direito em `Transcritor.zip` e escolha **"Extrair tudo..."** e depois **"Extrair"**.
    - **Importante:** não abra o programa de dentro do arquivo zip. Extraia primeiro.
 
 ## Como usar

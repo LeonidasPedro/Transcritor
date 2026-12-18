@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Monta a pasta Transcritor-1.3 e o Transcritor-1.3.zip a partir das fontes oficiais.
+# Monta a pasta Transcritor-1.3 e o Transcritor.zip a partir das fontes oficiais.
 # Uso (Linux/macOS/WSL): ./montar-zip.sh
 # Requer: curl, unzip, zip
 set -euo pipefail

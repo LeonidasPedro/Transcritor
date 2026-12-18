@@ -1,0 +1,9 @@
+TRANSCRITOR - VERSAO DE TESTE
+
+1. Extraia a pasta inteira (nao rode de dentro do zip).
+2. Clique duas vezes em INICIAR.bat.
+3. Se aparecer "O Windows protegeu o computador": Mais informacoes > Executar assim mesmo.
+4. O navegador abre em http://127.0.0.1:8080 . Escolha o audio e clique em Submit.
+5. Para encerrar, feche a janela preta.
+
+Tudo roda neste computador. Nada e enviado para a internet.

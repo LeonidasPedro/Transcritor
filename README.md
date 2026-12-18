@@ -40,7 +40,7 @@ Você **não precisa** criar conta nem entender nada desta página.
 
 ## Como usar
 
-1. Entre na pasta que foi extraída (`Transcritor-1.3`).
+1. Entre na pasta que foi extraída (`Transcritor-Teste`).
 2. Clique duas vezes em **`INICIAR.bat`**.
 3. Se aparecer uma tela azul dizendo **"O Windows protegeu o computador"**:
    clique em **"Mais informações"** e depois em **"Executar assim mesmo"**.

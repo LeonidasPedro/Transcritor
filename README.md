@@ -3,7 +3,7 @@
 Programa para **transformar gravações de áudio em texto** (transcrição), em português, no seu próprio computador com Windows.
 
 - **Tudo acontece no seu computador.** O áudio não é enviado para a internet, nem para nenhuma empresa ou servidor. Depois de baixado, o programa funciona até com a internet desligada.
-- **Não precisa instalar nada** nem pedir senha de administrador ou ajuda da TI.
+- **Não precisa instalar nada** nem pedir senha de administrador.
 - **É gratuito e de código aberto.** Qualquer pessoa pode conferir como ele funciona (veja "Como conferir que é seguro", no fim desta página).
 
 > ⚠️ Esta é uma **versão de teste**. A tela do programa ainda está em inglês.

@@ -54,7 +54,26 @@ Formatos aceitos: mp3, wav, m4a, ogg e a maioria dos áudios gravados no celular
 
 O programa só "escuta" o endereço `127.0.0.1`, que significa "este computador". Outros computadores da rede ou da internet não conseguem acessá-lo.
 
-### Montar a pasta manualmente (para quem quer auditar)
+### Conferir os arquivos (para quem quer auditar)
+
+O arquivo [`SHA256SUMS.txt`](SHA256SUMS.txt) traz a "impressão digital" (hash SHA-256) de cada arquivo do zip. Se um único byte for alterado, a impressão digital muda.
+
+Para ver a impressão digital de um arquivo no Windows, abra o PowerShell na pasta do programa e digite, por exemplo:
+
+```
+Get-FileHash .\bin\whisper-server.exe
+```
+
+O resultado deve ser igual à linha correspondente do `SHA256SUMS.txt`.
+
+Para montar o zip do zero, baixando tudo das fontes oficiais acima, use o script:
+
+- **Windows:** [`montar-zip.ps1`](montar-zip.ps1). Clique com o botão direito nele e escolha "Executar com o PowerShell", ou rode `powershell -ExecutionPolicy Bypass -File .\montar-zip.ps1`
+- **Linux, macOS ou WSL:** [`montar-zip.sh`](montar-zip.sh)
+
+Os arquivos gerados têm as mesmas impressões digitais do `SHA256SUMS.txt`. O ffmpeg é a exceção: a fonte dele é sempre a versão mais recente, então o hash dele pode mudar com o tempo.
+
+### Montar a pasta manualmente
 
 1. Baixe [`whisper-bin-x64.zip`](https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-bin-x64.zip) e coloque o conteúdo em `bin\`.
 2. Baixe [`ffmpeg-master-latest-win64-lgpl.zip`](https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-lgpl.zip) e copie `ffmpeg.exe` para `bin\`.

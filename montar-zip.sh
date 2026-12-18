@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Monta a pasta Transcritor-Teste e o Transcritor-Teste.zip a partir das fontes oficiais.
+# Monta a pasta Transcritor-1.3 e o Transcritor-1.3.zip a partir das fontes oficiais.
 # Uso (Linux/macOS/WSL): ./montar-zip.sh
 # Requer: curl, unzip, zip
 set -euo pipefail
 
 cd "$(dirname "$0")"
 DL=dl
-P=Transcritor-Teste
+P=Transcritor-1.3
 
 mkdir -p "$DL"
 [ -f "$DL/whisper-bin-x64.zip" ] || curl -fL -o "$DL/whisper-bin-x64.zip" \

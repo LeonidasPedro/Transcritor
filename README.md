@@ -1,4 +1,4 @@
-# Transcritor (versão de teste)
+# Transcritor (versão 1.3)
 
 Programa para **transformar gravações de áudio em texto** (transcrição), em português, no seu próprio computador com Windows.
 
@@ -6,7 +6,7 @@ Programa para **transformar gravações de áudio em texto** (transcrição), em
 - **Não precisa instalar nada** nem pedir senha de administrador.
 - **É gratuito e de código aberto.** Qualquer pessoa pode conferir como ele funciona (veja "Como conferir que é seguro", no fim desta página).
 
-> ⚠️ Esta é uma **versão de teste**. A tela do programa ainda está em inglês.
+> ⚠️ Esta é a **versão 1.3**. A tela do programa ainda está em inglês.
 
 ## O que é isto, exatamente
 
@@ -33,14 +33,14 @@ Você **não precisa** criar conta nem entender nada desta página.
 
 1. Nesta página, procure no lado direito a seção **"Releases"** e clique nela.
    (Se não encontrar, role a página até o fim ou acesse o link direto: `https://github.com/LeonidasPedro/Transcritor/releases`)
-2. Na versão mais recente, clique em **`Transcritor-Teste.zip`** para baixar. O arquivo tem cerca de 500 MB, então pode demorar alguns minutos.
+2. Na versão mais recente, clique em **`Transcritor-1.3.zip`** para baixar. O arquivo tem cerca de 500 MB, então pode demorar alguns minutos.
 3. Abra a pasta **Downloads** do seu computador.
-4. Clique com o botão direito em `Transcritor-Teste.zip` e escolha **"Extrair tudo..."** e depois **"Extrair"**.
+4. Clique com o botão direito em `Transcritor-1.3.zip` e escolha **"Extrair tudo..."** e depois **"Extrair"**.
    - **Importante:** não abra o programa de dentro do arquivo zip. Extraia primeiro.
 
 ## Como usar
 
-1. Entre na pasta que foi extraída (`Transcritor-Teste`).
+1. Entre na pasta que foi extraída (`Transcritor-1.3`).
 2. Clique duas vezes em **`INICIAR.bat`**.
 3. Se aparecer uma tela azul dizendo **"O Windows protegeu o computador"**:
    clique em **"Mais informações"** e depois em **"Executar assim mesmo"**.

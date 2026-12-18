@@ -1,5 +1,5 @@
 @echo off
-title Transcritor (teste) - feche esta janela para encerrar
+title Transcritor 1.3 - feche esta janela para encerrar
 cd /d "%~dp0bin"
 set PATH=%~dp0bin;%PATH%
 echo Iniciando... o navegador vai abrir em alguns segundos.

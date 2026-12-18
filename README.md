@@ -8,6 +8,23 @@ Programa para **transformar gravações de áudio em texto** (transcrição), em
 
 > ⚠️ Esta é uma **versão de teste**. A tela do programa ainda está em inglês.
 
+## O que é isto, exatamente
+
+O Transcritor **não é um programa novo**. Ele é só um atalho (o arquivo `INICIAR.bat`, com poucas linhas) que liga uma ferramenta que já existe, o **whisper.cpp**, já configurada para português, e abre a página dela no navegador. O pacote junta tudo que é preciso para isso numa pasta só, pronta para usar.
+
+**O que é o Whisper:** é um modelo de inteligência artificial de reconhecimento de fala, criado pela OpenAI e publicado em 2022 como código aberto. Ele "ouve" um áudio e escreve o que foi falado, em dezenas de idiomas, incluindo português.
+
+- Anúncio oficial: https://openai.com/index/whisper/
+- Código original: https://github.com/openai/whisper
+- Artigo científico: https://arxiv.org/abs/2212.04356
+
+**O que é o whisper.cpp:** é uma versão do Whisper reescrita para rodar de forma leve em computadores comuns, sem placa de vídeo e sem precisar instalar Python. Também é de código aberto, mantida pela comunidade (projeto ggml). É ela que faz a transcrição de fato.
+
+- Código e downloads: https://github.com/ggml-org/whisper.cpp
+- Modelos prontos para usar: https://huggingface.co/ggerganov/whisper.cpp
+
+Ou seja: quem transcreve é o Whisper, rodando pelo whisper.cpp. O Transcritor só facilita abrir.
+
 ---
 
 ## Como baixar (passo a passo)
